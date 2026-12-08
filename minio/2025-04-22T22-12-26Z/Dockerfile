@@ -1,1 +1,2 @@
-FROM quay.io/minio/minio:RELEASE.2025-04-08T15-41-24Z
+FROM minio/minio:RELEASE.2025-10-15T17-29-55Z
+# FROM quay.io/minio/minio:RELEASE.2025-04-08T15-41-24Z
